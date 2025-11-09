@@ -18,10 +18,10 @@ struct ContentView: View {
                 HStack {
                     Spacer()
                     Image("card2")
-                        .shadow(radius: 10)
+                        .shadow(radius: 15)
                     Spacer()
                     Image("card3")
-                        .shadow(radius: 10)
+                        .shadow(radius: 15)
                     Spacer()
                 }
                 Spacer()
